@@ -147,9 +147,9 @@ PBA-AutoPack/
 - **Founder & Lead Architect:** [Akash Tanna](https://github.com/akashtanna)
 - **Location:** Gujarat, India
 - **Official Website:** [poweredbyakash.in](https://www.poweredbyakash.in/)
-- **Quotation:** quotation@poweredbyakash.in ([Gmail](https://mail.google.com/mail/?view=cm&fs=1&to=quotation@poweredbyakash.in) · [Mail App](mailto:quotation@poweredbyakash.in))
-- **Contact & Support:** contact@poweredbyakash.in ([Gmail](https://mail.google.com/mail/?view=cm&fs=1&to=contact@poweredbyakash.in) · [Mail App](mailto:contact@poweredbyakash.in))
-- **Founder:** ounder@poweredbyakash.in ([Gmail](https://mail.google.com/mail/?view=cm&fs=1&to=founder@poweredbyakash.in) · [Mail App](mailto:founder@poweredbyakash.in))
+- **Quotation:** [quotation@poweredbyakash.in](https://mail.google.com/mail/?view=cm&fs=1&to=quotation@poweredbyakash.in) ([Gmail](https://mail.google.com/mail/?view=cm&fs=1&to=quotation@poweredbyakash.in) · [Mail App](mailto:quotation@poweredbyakash.in))
+- **Contact & Support:** [contact@poweredbyakash.in](https://mail.google.com/mail/?view=cm&fs=1&to=contact@poweredbyakash.in) ([Gmail](https://mail.google.com/mail/?view=cm&fs=1&to=contact@poweredbyakash.in) · [Mail App](mailto:contact@poweredbyakash.in))
+- **Founder:** [founder@poweredbyakash.in](https://mail.google.com/mail/?view=cm&fs=1&to=founder@poweredbyakash.in) ([Gmail](https://mail.google.com/mail/?view=cm&fs=1&to=founder@poweredbyakash.in) · [Mail App](mailto:founder@poweredbyakash.in))
 
 ---
 
