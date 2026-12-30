@@ -147,6 +147,9 @@ PBA-AutoPack/
 - **Founder & Lead Architect:** [Akash Tanna](https://github.com/akashtanna)
 - **Location:** Gujarat, India
 - **Official Website:** [poweredbyakash.in](https://www.poweredbyakash.in/)
+- **Quotation:** [quotation@poweredbyakash.in](mailto:quotation@poweredbyakash.in)
+- **Contact & Support:** [contact@poweredbyakash.in](mailto:contact@poweredbyakash.in)
+- **Founder:** [founder@poweredbyakash.in](mailto:founder@poweredbyakash.in)
 
 ---
 
