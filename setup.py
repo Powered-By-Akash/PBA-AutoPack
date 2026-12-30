@@ -11,7 +11,7 @@ setup(
     long_description=long_description,
     long_description_content_type="text/markdown",
     author="Akash Tanna",
-    author_email="Poweredbyakash@gmail.com",
+    author_email="founder@poweredbyakash.in",
     url="https://github.com/Powered-By-Akash/PBA-AutoPack",
     project_urls={
         "Organization": "https://github.com/Powered-By-Akash",
