@@ -6,8 +6,8 @@ build-backend = "setuptools.build_meta"
 name = "pba-autopack"
 version = "2025.1.0"
 authors = [
-  { name = "Akash Tanna", email = "Poweredbyakash@gmail.com" },
-  { name = "Powered By Akash", email = "support@poweredbyakash.in" },
+  { name = "Akash Tanna", email = "founder@poweredbyakash.in" },
+  { name = "Powered By Akash", email = "contact@poweredbyakash.in" },
 ]
 description = "Python COM Automation Engine & High-Precision CAD Drafting Toolkit for AutoCAD"
 readme = "README.md"
